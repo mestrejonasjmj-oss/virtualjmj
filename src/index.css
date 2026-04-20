@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-acai: #3A0335;
+  --color-acai-light: #5E0556;
+  --color-acai-dark: #250222;
+  --color-geometric-gray: #f4f4f4;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-white text-[#333];
+  }
+}
+
+@layer utilities {
+  .geometric-shadow {
+    box-shadow: 20px 20px 0px rgba(58, 3, 53, 0.1);
+  }
+}
